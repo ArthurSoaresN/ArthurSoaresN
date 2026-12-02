@@ -4,8 +4,8 @@ Estudante de Sistemas de Informação na Universidade Federal de Sergipe e profi
 Focado em construir uma base sólida em computação.
 
 <div align="left">
-  <img height="230em" src="https://github-readme-stats.vercel.app/api?username=ArthurSoaresN&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-  <img height="230em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSoaresN&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+  <img height="230em" src="https://github-readme-stats-rouge-five-88.vercel.app/api?username=ArthurSoaresN&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+  <img height="230em" src="https://github-readme-stats-rouge-five-88.vercel.app/api/top-langs/?username=ArthurSoaresN&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
 </div>
 
 ### 🌐 **Linguagens** 
